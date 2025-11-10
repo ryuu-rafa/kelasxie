@@ -10,7 +10,7 @@
     <center>
     <h1>List Data Siswa</h1>
     </center>
-    <center><a href="{{ route('siswa.create') }}">Tambah Data Siswa</a></center>
+    <center><a href="{{ route('siswa.create') }}">Tambah Data</a></center>
     <center>
     <table border="1" cellpadding="10" cellspacing="1">
         <thead></thead>
